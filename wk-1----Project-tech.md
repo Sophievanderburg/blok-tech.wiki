@@ -1,6 +1,6 @@
 # Week 1 - Project Tech
 ## Target audience
-My target audience for this block are people who want to find other people to go to concerts/festivals with. 
+My target audience for this project are people who want to find other people to go to concerts/festivals with. 
 Sometimes your friends do not like the same music as you do. That means they do not enjoy the same concerts/festivals as you do. You want to go to these concerts, but you know your friends won't have a good time. You do not want to bother your friends, so you are looking for people that will go with you and have a good time. 
 
 ## Jobstories
@@ -11,7 +11,7 @@ Sometimes your friends do not like the same music as you do. That means they do 
 5.  When I am sure I want to go to a concert with this person, I want to search for concerts of our music style, so I can plan a concert with my match.
 
 ### Chosen jobstory 
-3. When I found someone I like , I want to save them, so I can send them a message later and get to know them.
+3. When I found someone I like , I want to save them, so I can send them a message later and get to know them. <br />
 4.  When I do not like the person is saved, I want to delete them from my saved list, so I can look for a real match.
 (I chose 2 because they belong together)
 
