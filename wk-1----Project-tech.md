@@ -14,8 +14,11 @@ Sometimes your friends do not like the same music as you do. That means they do 
 3. When I found someone I like , I want to save them, so I can send them a message later and get to know them.
 
 ## Requirements list
-
-
+* Profile of person that is searching
+* Profile of person that might be a match
+* Button to save the match
+* Page with a list of all saved people
+*  
 
 ## Small wireframe
 
