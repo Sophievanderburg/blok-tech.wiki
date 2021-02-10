@@ -18,7 +18,7 @@ Core principles of the Progressive Enhancement strategy:
 * Enhanced behaviour is provided by externally linked Javascript
 * User web browser preferences are respected
 
-**Used sources**
+## Used sources
 * Craig, W. (2011, February 11). Progressive Enhancement 101: Overview and Best Practices. Webfx. https://www.webfx.com/blog/web-design/progressive-enhancement/
 
 * Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
