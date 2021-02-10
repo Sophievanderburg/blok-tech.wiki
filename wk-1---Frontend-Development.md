@@ -17,3 +17,15 @@ Core principles of the Progressive Enhancement strategy:
 * Enhanced layout is provided by externally linked CSS
 * Enhanced behaviour is provided by externally linked Javascript
 * User web browser preferences are respected
+
+**Used sources**
+* Craig, W. (2011, February 11). Progressive Enhancement 101: Overview and Best Practices. Webfx. https://www.webfx.com/blog/web-design/progressive-enhancement/
+
+* Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+* FreeCodeCamp. (2018, 26 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+
+* Silver, A. (2018, April 1). Progressive enhancement explained simply. Adam Silver. https://medium.com/@adambsilver/progressive-enhancement-explained-simply-32dd1dc9e064
+
+* Gustafson, A. (2008, October 7). Understanding Progressive Enhancement. A List Apart. https://alistapart.com/article/understandingprogressiveenhancement/
+
