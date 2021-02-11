@@ -23,5 +23,5 @@ Sometimes your friends do not like the same music as you do. That means they do 
 
 
 ## Small wireframe
-![Picture of wireframe, made for the feature| 20%](https://github.com/Sophievanderburg/blok-tech/wiki/images/wk1_pt_wireframe.png)
+![Picture of wireframe, made for the feature](https://github.com/Sophievanderburg/blok-tech/wiki/images/wk1_pt_wireframe.png | 20%)
 
