@@ -1,4 +1,4 @@
-# Week 2 -  research templating engines
+Desk research: templating engines
 
 | Pug           | Ejs           | Handlebars  |
 | ------------- |-------------| -----------|
