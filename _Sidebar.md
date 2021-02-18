@@ -6,8 +6,6 @@
 * [Week 1 - Progressive enhancement](https://github.com/Sophievanderburg/blok-tech/wiki/wk-1---Frontend-Development)
 * [Week 2 - Code plan: Client side](httpshttps://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Frontend-development)
 
-
-
 # Backend development
 * [Week 1](https://github.com/Sophievanderburg/blok-tech/wiki/wk-1---Backend-Development)
 * [Week 2 - templating engine research](https://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Backend-development)
