@@ -9,15 +9,17 @@ Sometimes your friends do not like the same music as you do. That means they do 
 4.  When I found someone I like , I want to save them, so I can send them a message later and get to know them.
 5.  When I do not like the person is saved, I want to delete them from my saved list, so I can look for a real match.
 6.  When I am sure I want to go to a concert with this person, I want to search for concerts of our music style, so I can plan a concert with my match.
+7. When I don't really want to get to know a saved match, I want to remove them form the list, so I can get to know other people.
 
 ### Chosen jobstory 
-2.  When The app knows my music taste, I want to see possible matches, so I can get to know the people I think I like.
+7. When I don't really want to get to know a saved match, I want to remove them form the list, so I can get to know other people.
 
 
 ## Requirements list
 * Profile of the person who is searching.
 * Profiles of possible matches.
 * Page where the possible matches can be viewed.
+* Button that people can be removed.
 
 
 
