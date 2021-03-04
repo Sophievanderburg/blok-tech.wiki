@@ -1,7 +1,7 @@
 # Project tech
-* [Week 1 - concept](https://github.com/Sophievanderburg/blok-tech/wiki/wk-1----Project-tech) 
-* [Week 2 - git strategy](https://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Project-tech)
-* [Week 3 - Development tooling research](https://github.com/Sophievanderburg/blok-tech/wiki/Wk-3-Project-tech)
+* [Concept](https://github.com/Sophievanderburg/blok-tech/wiki/wk-1----Project-tech) 
+* [Git strategy](https://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Project-tech)
+* [Development tooling research](https://github.com/Sophievanderburg/blok-tech/wiki/Wk-3-Project-tech)
 
 # Frontend development
 * [Progressive enhancement](https://github.com/Sophievanderburg/blok-tech/wiki/wk-1---Frontend-Development)
@@ -10,5 +10,6 @@
 
 # Backend development
 * [Week 1](https://github.com/Sophievanderburg/blok-tech/wiki/wk-1---Backend-Development)
-* [Week 2 - templating engine research](https://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Backend-development)
+* [Templating engine research](https://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Backend-development)
+* [Database structure]()
 
