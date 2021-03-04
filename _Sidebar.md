@@ -7,7 +7,7 @@
 * [Progressive enhancement](https://github.com/Sophievanderburg/blok-tech/wiki/wk-1---Frontend-Development)
 * [Code plan: Client side](https://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Frontend-development)
 * [Scope & context](https://github.com/Sophievanderburg/blok-tech/wiki/wk-3---frontend:-Scope-&-context)
-* [Hoisting & closures]()
+* [Hoisting & closures](https://github.com/Sophievanderburg/blok-tech/wiki/wk-3---Hoisting-&-closures)
 
 # Backend development
 * [Week 1](https://github.com/Sophievanderburg/blok-tech/wiki/wk-1---Backend-Development)
