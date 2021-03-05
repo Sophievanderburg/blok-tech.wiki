@@ -38,6 +38,30 @@ The benefit of a global variable is that you can use it in multiple functions. T
 
 
 ## Context
+Context refers to the DOM-object to which a function belongs.
+The ``this`` keyword refers to the DOM-object to which the function belongs. This means that context is the value of the ``this`` keyword.
+
+HTML
+```
+<p id="tekst">Hello there</p>
+<p id="tekst2">Hello there</p>
+```
+
+Javascript
+```
+var text = document.querySelector("#tekst");
+var text2 = document.querySelector("#tekst2");
+
+text.addEventListener('click', wijzigTekst);
+text2.addEventListener('click', wijzigTekst);
+
+function  wijzigTekst() {
+  this.textContent = "Bye then!"
+}
+```
+When you click on one of the text-elements, only that element changes to "Bye Then!", because of ``this.textContent``.
+This way you can use one function for multiple HTML-elements.
+
 
 ## Used sources
 * W3Schools. (z.d.). JavaScript Scope. Geraadpleegd op 5 maart 2021, van https://www.w3schools.com/js/js_scope.asp
