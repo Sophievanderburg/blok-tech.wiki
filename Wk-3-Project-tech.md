@@ -13,7 +13,16 @@ I only adjusted the font size, of the rest I thought the default was good.
 #### Linter
 "lint, or a linter, is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs."(Wikipedia). A linter also helps you keep a consistent code style. It helps you with finding syntax errors: this saves you a lot of time going over the code finding a problem like forgetting a semicolon.
 
-I installed ESLint. Multiple resources say that this is the best linter. It is also to most used linter. That is why I chose ESLint.
+ESLint, JSHint & JSLint came forward the most, so I researched them more than the rest
+| ESLint                            | JSHint                          | JSLint                             |
+| --------------------------------- |---------------------------------| -----------------------------------|
+| 8 million intsalls                | 1.8 million installs            | 136,000 installs                   |
+| configurable                      | configurable                    | not configurable                   |
+| Completely supports ES6 and React | Supports basic ES6              | No support for ES6 or React        |
+| Flexible and extensible           | Every rule is configurable      | simplicity and speed               |
+
+
+I installed ESLint. For me it was either ESLint or JSHint, because JSLint is not configurable. After that I dit not really know how to choose, because they are both well reviewed. What made me make this decision was that JSHints only support basic ES6. Also, multiple resources said that ESLint is the best linter. And lastly, ESLint is also to most used linter. That is why I chose ESLint.
 
 #### Formatter
 Formatting does not have anything to do with working code. Formatting is for people who code, so they can read code form others (and their own) better.
@@ -24,6 +33,7 @@ I installed Prettier as code formatter.
 CLI's and configurations
 
 ## :books: Used sources
+* https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49
 * https://livecodestream.dev/post/the-best-vs-code-extensions-for-javascript-developers-for-2021/
 * https://www.sitepoint.com/vs-code-extensions-javascript-developers/
 * https://en.wikipedia.org/wiki/Lint(software)
