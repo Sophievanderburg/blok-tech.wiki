@@ -5,7 +5,7 @@ Scope refers to the visibility of variables in the javascript code: which functi
 
 ### 🌏  Global variables
 All functions can  see variables that are not in another function. 
-Variables that are not in any function are called: **global variables**.
+Variables that are not in any function are called: **global variables**. All global variables belong to the window object.
 
 ```
 var genre = "Pop";
@@ -29,6 +29,9 @@ function myGenre() {
 console.log(genre); // console says: Uncaught ReferenceError: genre is not defined
 myGenre(); // console says: "Pop"
 ```
+Function arguments (parameters) work as local variables inside functions.
+
+
 
 The benefit of a global variable is that you can use it in multiple functions. That way you don't have to make that variable in every function.
 
@@ -37,3 +40,7 @@ The benefit of a global variable is that you can use it in multiple functions. T
 ## Context
 
 ## Used sources
+* W3Schools. (z.d.). JavaScript Scope. Geraadpleegd op 5 maart 2021, van https://www.w3schools.com/js/js_scope.asp
+* Chisholm, K. (2014, 22 oktober). What is the Difference Between Scope and Context in JavaScript? blog.kevinchisholm. https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
+* Morr, R. (2013, 16 augustus). Understanding Scope and Context in JavaScript. ryanmorr. http://ryanmorr.com/understanding-scope-and-context-in-javascript/
+* Ahmed, H. (2017, 15 februari). Understanding Scope in JavaScript. scotch. https://scotch.io/tutorials/understanding-scope-in-javascript
