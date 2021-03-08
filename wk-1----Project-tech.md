@@ -16,13 +16,11 @@ Sometimes your friends do not like the same music as you do. That means they do 
 
 
 ## Requirements list
-* Profile of the person who is searching.
-* Profiles of possible matches.
-* Page where the possible matches can be viewed.
-* Button that people can be removed.
+* Profiles of users (database)
+* Page where the saved matches can be viewed
+* Button that matches can be removed
 
 
-
-## Small wireframe
-![Picture of wireframe](https://github.com/Sophievanderburg/blok-tech/wiki/images/wk1_pt_wireframe.png)
+## Page designs
+![Picture of wireframe](https://github.com/Sophievanderburg/blok-tech/wiki/images/page_designs.png)
 
