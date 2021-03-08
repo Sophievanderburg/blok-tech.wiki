@@ -1,4 +1,4 @@
-# Database structure
+# 💾 Database structure
 
 Once you have created a database with [MongoDB Atlas](https://docs.atlas.mongodb.com/getting-started/), you can start filling your database.
 In the **database collection** you should make documents like this:</br>  
