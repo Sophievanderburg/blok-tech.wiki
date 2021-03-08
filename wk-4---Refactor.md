@@ -2,7 +2,7 @@
 
 ## Refactor 1
 Before
-```
+``` js
     function onsavedmatch(req, res) {
       db.collection('users').find().toArray()
         .then(results => {
@@ -11,7 +11,7 @@ Before
       }
 ```
 After
-```
+``` js
     function onsavedmatch(req, res) {
       db.collection('users').find().toArray()
         .then(results => {
@@ -26,7 +26,7 @@ I changed this so the object is more clear. This way you do not have to look as 
 
 ## Refactor 2
 Before
-```
+``` js
 const express = require("express");
 const methodOverride = require('method-override');
 const app = express();
@@ -41,7 +41,7 @@ var dbCollectionName = process.env.DB_COLLECTION_NAME;
 ```
 
 After
-```
+``` js
 const express = require("express");
 const methodOverride = require('method-override');
 const app = express();
