@@ -1,4 +1,4 @@
-# Desk research: Scope & context
+# 📚  Desk research: Scope & context
 
 ## Scope
 Scope refers to the visibility of variables in the javascript code: which functions can see which variables
