@@ -11,7 +11,6 @@
 * [Hoisting & closures](https://github.com/Sophievanderburg/blok-tech/wiki/wk-3---Hoisting-&-closures)
 
 # Backend development
-* [Week 1](https://github.com/Sophievanderburg/blok-tech/wiki/wk-1---Backend-Development)
 * [Templating engine research](https://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Backend-development)
 * [Database structure](https://github.com/Sophievanderburg/blok-tech/wiki/Database-structure)
 
