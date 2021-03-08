@@ -1,4 +1,4 @@
-# Refactor
+# 👌 Refactor
 
 ## Refactor 1
 Before
