@@ -1,4 +1,4 @@
-# Desk research: Progressive enhancement
+# 📚 Desk research: Progressive enhancement
 Progressive enhancement (PE in short) is a methodology for developing web applications. 
 It means that you start with a rock-solid foundation. Once that foundation is finished you can add more features to it. But there’s no point in enhancing something if it doesn’t add value. </br>
 
