@@ -1,8 +1,8 @@
-## Target audience
-My target audience for this project are people who want to find other people to go to concerts/festivals with. The macth is based on the music taste.<br />
-Sometimes your friends do not like the same music as you do. That means they do not enjoy the same concerts/festivals as you do. You want to go to these concerts, but you know your friends won't have a good time. You do not want to bother your friends, so you are looking for people that will go with you and have a good time. 
+## 🧑‍🤝‍🧑 Target audience
+My target audience for this project are people who want to find other people to go to concerts/festivals with. The match is based on the music taste.<br />
+Sometimes your friends do not like the same music as you do. That means they do not enjoy the same concerts/festivals. You want to go to these events, but you know your friends won't have a good time. You do not want to bother your friends, so you are looking for people that will go with you and have a good time!  
 
-## Jobstories
+## 🔢 Jobstories
 1.  When I am new to the app, I want to let the app know what my music taste is, so I can find people with the same music taste.
 2.  When the app knows my music taste, I want to see possible matches, so I can get to know the people I think I like.
 3.  When I am searching for people, I want to filter, so I can find people who will be a match.
@@ -15,12 +15,12 @@ Sometimes your friends do not like the same music as you do. That means they do 
 7. When I have saved someone I don't want to get to know afterwards, I want to remove this person from the list, so I can get to know other people.
 
 
-## Requirements list
+## ✅ Requirements list
 * Profiles of users (database)
 * Page where the saved matches can be viewed
 * Button that matches can be removed
 
 
-## Page designs
+## ✏️ Page designs
 ![Picture of wireframe](https://github.com/Sophievanderburg/blok-tech/wiki/images/page_designs.png)
 
