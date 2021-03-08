@@ -1,4 +1,4 @@
-# Hoisting & closures
+# 📚 Desk research: Hoisting & closures
 ## Hoisting
 
 
