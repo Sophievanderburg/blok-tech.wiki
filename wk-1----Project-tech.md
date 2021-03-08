@@ -9,10 +9,10 @@ Sometimes your friends do not like the same music as you do. That means they do 
 4.  When I found someone I like , I want to save them, so I can send them a message later and get to know them.
 5.  When I do not like the person is saved, I want to delete them from my saved list, so I can look for a real match.
 6.  When I am sure I want to go to a concert with this person, I want to search for concerts of our music style, so I can plan a concert with my match.
-7. When I have sevd a match I do not want to know, I want to remove this person form the list, so I can get to know other people.
+7. When I have saved a match I do not want to know, I want to remove this person form the list, so I can get to know other people.
 
 ### Chosen jobstory 
-7. When I have sevd a match I do not want to know, I want to remove this person form the list, so I can get to know other people.
+7. When I have saved a match I do not want to know, I want to remove this person form the list, so I can get to know other people.
 
 
 ## Requirements list
