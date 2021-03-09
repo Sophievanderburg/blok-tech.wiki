@@ -1,11 +1,11 @@
 # Codeplan: Client side
-HTML    
+## HTML    
 ![breakdownschets HTML](https://github.com/Sophievanderburg/blok-tech/wiki/images/wk2_fe_html.png)      
 
-CSS    
+## CSS    
 ![breakdownschets HTML](https://github.com/Sophievanderburg/blok-tech/wiki/images/wk2_fe_css.png)  
 
-JavaScript   
+## JavaScript   
 ![breakdownschets HTML](https://github.com/Sophievanderburg/blok-tech/wiki/images/wk2_fe_js.png) 
 
 
