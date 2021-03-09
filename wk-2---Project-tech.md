@@ -1,4 +1,4 @@
-## Git strategy
+## 👩‍💻 Git strategy
 Rules for myself
 * I commit/add/push through the CLI, except for the wikipages and the README.md .
 * Commit every time something you changed works.
