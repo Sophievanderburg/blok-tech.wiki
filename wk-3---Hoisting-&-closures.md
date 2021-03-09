@@ -27,9 +27,9 @@ This wil not work, because only the declarations (```var greeting```) are hoiste
 **Const & let variables**   
 With ``const`` & ``let`` variables, it does not work this way. These variables are hoisted in top of the code, but not initialized. So they can not be used until the variable is declared.
 If you use a ``let`` variable before it is declared, it will give you a Reference error.
-If you use a ``const`` varibale before it is decalre, it will gove you a syntax error.
+If you use a ``const`` variable before it is declare, it will give you a syntax error.
 
-If you want to avoid a lot of trouble, just place the code in the right order. 😄 
+It is good to know what hoisting does. But if you want to avoid a lot of trouble, just place the code in the right order  I think. 😄 
 
 
 ## 🔐 Closures
@@ -38,7 +38,7 @@ In JavaScript, a closure gives an inner function access to an outer function’s
 **An inner function has acces to three scopes:**
 1. Its own scope
 2. The scope of the outer function
-3. The global variables
+3. The global scope
 
 **Example 1: Own scope**
 ``` js
@@ -62,11 +62,11 @@ function sendGreeting() {
   }
   makeGreeting();
 }
-sendGreeting();
+sendGreeting(); 
 ```
-This also works, because inner functions have acces to variables that are declared in their outer function. 
+This also works, because inner functions have acces to variables that are declared in their outer function. So the function "makeGreeting" can use the variables in the function "sendGreeting".
 
-**Example 3: Global variables**
+**Example 3: Global scope**
 ``` js
 var greeting = "Hello there,";
 
@@ -78,7 +78,7 @@ function sendGreeting() {
 }
 sendGreeting();
 ```
-This works, because inner functions have acces to global variables. Ofcourse, you should not use this code, but it explains closures. 👍 
+This works, because inner functions have acces to the global scope. This means that the function "makeGreeting" can use all the variables that are not nested in any function (global variables). Of course, you should not use this code, but it explains closures. 👍 
 
 ## Used sources
 * W3schools. (n.d.). JavaScript Hoisting. Retrieved March 9, 2021, from https://www.w3schools.com/js/js_hoisting.asp
