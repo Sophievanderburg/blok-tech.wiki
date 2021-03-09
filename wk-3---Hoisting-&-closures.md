@@ -1,5 +1,5 @@
 # 📚 Desk research: Hoisting & closures
-## Hoisting
+## 🔝 Hoisting
 Before I start explaining hoisting, one thing is important. A variable contains of 2 things: a declaration and an initialization.   
 In the variable `` var greeting = "Hello"``, ``var greeting`` is the declaration & ``= "Hello"`` is the initialization.
 
@@ -32,7 +32,7 @@ If you use a ``const`` varibale before it is decalre, it will gove you a syntax 
 If you want to avoid a lot of trouble, just place the code in the right order. 😄 
 
 
-## Closures
+## 🔐 Closures
 In JavaScript, a closure gives an inner function access to an outer function’s scope. This means that an inner function can use variables that are declared in the outer function. Closures are created every time a function is created, at function creation time.   
 
 **An inner function has acces to tree scopes:**
