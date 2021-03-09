@@ -18,6 +18,18 @@ Core principles of the Progressive Enhancement strategy:
 * Enhanced behaviour is provided by externally linked Javascript
 * User web browser preferences are respected
 
+## How I use progressive enhancement in my feature
+The main thing about my feature is that I have to delete someone from your saved matches list.
+
+**1. CSS**   
+The most obvious way to use progressive enhancement is CSS. CSS makes the user experience so much more valuable. So ofcourse, I will used this in my application.
+
+**2. Are you sure you want to delete this person?**   
+You have to confirm if you want to delete the person when you pushed a remove button. This way you will not delete someone by accident.
+
+**3. Delete from profile**   
+You can go to the profile of a saved match and delete that person there. By going to the profile first, you can take a good look at the profile and decide if you really want to delete this person. Otherwise, the user may regret deleting a person after he has done it.
+
 ## Used sources
 * Craig, W. (2011, February 11). Progressive Enhancement 101: Overview and Best Practices. Webfx. https://www.webfx.com/blog/web-design/progressive-enhancement/
 
