@@ -35,7 +35,7 @@ If you want to avoid a lot of trouble, just place the code in the right order. �
 ## 🔐 Closures
 In JavaScript, a closure gives an inner function access to an outer function’s scope. This means that an inner function can use variables that are declared in the outer function. Closures are created every time a function is created, at function creation time.   
 
-**An inner function has acces to tree scopes:**
+**An inner function has acces to three scopes:**
 1. Its own scope
 2. The scope of the outer function
 3. The global variables
