@@ -3,7 +3,7 @@
 Before I start explaining hoisting, one thing is important. A variable contains of 2 things: a declaration and an initialization.   
 In the variable `` var greeting = "Hello"``, ``var greeting`` is the declaration & ``= "Hello"`` is the initialization.
 
-Hoisting moves all **declarations** to the top of the current scope. This means that in Javascript, a variable can be used before it has been declared. 
+Hoisting moves all **declarations** to the top of the current scope. This means that in Javascript, a variable can be used (in a function for example) before it has been declared. 
 
 **Example 1**
 ``` js
