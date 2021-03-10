@@ -9,7 +9,7 @@ Heroku is fully managed, giving developers the freedom to focus on their core pr
 ## My deploying experience
 When you deploy for the first time with Heroku, it might be a bit of work. I think the steps on the Heroku website are not as clear as they can be. There is one main "roadmap" of how to use it, but when you want to do things a certain way you need to go to another page. Which is, in my opinion, not very convenient. Maybe Heroku should consider rebuilding those flows and make the user choose in the beginning which path they want to follow. Eventually I made it work, with help some of a friend and Google (Google is my best friend when it comes to developing).
 
-## A view things you need to know when you use Heroku
+## Problems I encountered 
 When I was trying to deploy my application, I encountered a view problems. I'd like to share them with you so that you don't have to get as frustrated as I was.
 
 1. If you use a MongoDB Atlas database, you need to set your IP adress to "0.0.0.0/0". You can do this at Network Acces which stands in the sidebar of the Atlas overview. 
