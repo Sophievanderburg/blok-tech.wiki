@@ -55,3 +55,46 @@ const dbName = process.env.DB_NAME;
 const dbCollectionName = process.env.DB_COLLECTION_NAME;
 ```
 I used conts/let & var togheter...
+
+
+## Refactor 3
+Before
+```html
+<input type="text" name="genre1" id="genre1" />
+<input name="genre2" type="text" id="genre2" />
+<input type="text" id="genre3" name="genre3"  />
+```
+
+After
+```html
+<input type="text" name="genre1" id="genre1" />
+<input type="text" name="genre2" id="genre2" />
+<input type="text" name="genre3" id="genre3" />
+```
+This way it is much more organised than with the before. It looks messy.
+
+
+## Refactor 4
+Before
+```html
+<div><%- include('partials/header.ejs') %></div>
+```
+
+After
+``` html
+<header><%- include('partials/header.ejs') %></header>
+```
+At first the ``<header></header>`` tags stood in the partials. This was not very useful for the CSS selectors.
+
+
+## Refactor 5
+Before
+```js
+const connectionUri = process.env.MONGO_URI;
+```
+
+After
+```js
+const uri = process.env.MONGO_URI;
+```
+I changed this, because 'connection' was not necessary. With the comments I already indicate that these variables are for the database connection.
