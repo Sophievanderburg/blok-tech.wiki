@@ -30,14 +30,25 @@ Sometimes your friends do not like the same music as you do. That means they do 
 **Google Play Store**    
 When you push the button, you need to confirm that you want to delete the app.
 
+![Screenshot Google Play store](https://github.com/Sophievanderburg/blok-tech/wiki/images/app.png)
+
+
 **Asos**    
-When you push the trashcan icon the item will be deleted from your list immediately.
+When you push the trashcan icon, the item will be deleted from your list immediately.
+
+![Screenshot ASOS](https://github.com/Sophievanderburg/blok-tech/wiki/images/ASOS.png)
+
 
 **Delete a contact from your contactlist**   
 You need to confirm that you want to delete this person.
 
+![Screenshot Contact](https://github.com/Sophievanderburg/blok-tech/wiki/images/contact.png)
+
+
 **Instagram Unfollow**    
-No confirmation needed.
+When you click on 'niet meer volgen' (unfollow), you do not need to confirm if you really want to unfollow this person.
+
+![Screenshot Instagram](https://github.com/Sophievanderburg/blok-tech/wiki/images/instagram.png)
 
 
-**Conclusion:** Some deleting paterns use a confirmation and some do not. When I was testing these patterns I discovered that I find it more comfortable to confirm before you delete something. This way you will not delete something by accident. So I will use a deleting pattern with confirmation in my app.
+**Conclusion:** Some deleting patterns use a confirmation before deleting and some do not. When I was testing these patterns I discovered that I find it more comfortable to confirm before you delete something. This way you will not delete something by accident. So I will use a deleting pattern with confirmation in my app.
