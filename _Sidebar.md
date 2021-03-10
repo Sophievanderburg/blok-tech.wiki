@@ -1,7 +1,7 @@
 # Project tech
 * [Concept](https://github.com/Sophievanderburg/blok-tech/wiki/wk-1----Project-tech) 
 * [Git strategy](https://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Project-tech)
-* [Development tooling research](https://github.com/Sophievanderburg/blok-tech/wiki/Wk-3-Project-tech)
+* [Development tooling](https://github.com/Sophievanderburg/blok-tech/wiki/Wk-3-Project-tech)
 * [Refactor](https://github.com/Sophievanderburg/blok-tech/wiki/wk-4---Refactor)
 * [Deploying](https://github.com/Sophievanderburg/blok-tech/wiki/wk-4---Deploying)
 
@@ -12,6 +12,6 @@
 * [Hoisting & closures](https://github.com/Sophievanderburg/blok-tech/wiki/wk-3---Hoisting-&-closures)
 
 # Backend development
-* [Templating engine research](https://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Backend-development)
+* [Templating engine](https://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Backend-development)
 * [Database structure](https://github.com/Sophievanderburg/blok-tech/wiki/Database-structure)
 
