@@ -1,4 +1,4 @@
-# Desk research: templating engines
+# 📚 Desk research: Templating engines
 
 | Pug           | Ejs           | Handlebars  |
 | ------------- |-------------| -----------|
