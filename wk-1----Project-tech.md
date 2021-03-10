@@ -22,5 +22,5 @@ Sometimes your friends do not like the same music as you do. That means they do 
 
 
 ## ✏️ Page designs
-![Picture of wireframe](https://github.com/Sophievanderburg/blok-tech/wiki/images/page_designs.png)
-
+![Picture of styleguide](https://github.com/Sophievanderburg/blok-tech/wiki/images/style.png)
+![Picture of page designs](https://github.com/Sophievanderburg/blok-tech/wiki/images/page_designs.png)
