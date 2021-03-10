@@ -3,6 +3,7 @@
 * [Git strategy](https://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Project-tech)
 * [Development tooling research](https://github.com/Sophievanderburg/blok-tech/wiki/Wk-3-Project-tech)
 * [Refactor](https://github.com/Sophievanderburg/blok-tech/wiki/wk-4---Refactor)
+* [Deploying](https://github.com/Sophievanderburg/blok-tech/wiki/wk-4---Deploying)
 
 # Frontend development
 * [Code plan: Client side](https://github.com/Sophievanderburg/blok-tech/wiki/wk-2---Frontend-development)
