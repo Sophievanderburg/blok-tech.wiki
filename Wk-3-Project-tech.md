@@ -3,6 +3,7 @@
 ## 🎨 Text Editors Themes
 I think the color theme is to make you work space look nice. It also helps you to write code by giving certain parts of code a certain color.
 For the color theme I chose the Dracula official theme from Dracula theme. I chose this theme because I liked the colors and this theme also shows you the less than sign. This way you know where you put variables in you EJS-files.
+![Picture of wireframe](https://github.com/Sophievanderburg/blok-tech/wiki/images/dracula.jpg)
 
 ## ⚙️ Text Editor Settings 
 With the text editor settings you can adjust settings to your preferences. 
