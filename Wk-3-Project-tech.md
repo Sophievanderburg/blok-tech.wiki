@@ -1,4 +1,4 @@
-# 📚 Desk research: Development tooling
+# 📚 Desk research: Developing environment
 
 ## 🎨 Text Editors Themes
 I think the color theme is to make you work space look nice. It also helps you to write code by giving certain parts of code a certain color.
@@ -44,11 +44,15 @@ Beautify, Prettier & JS refactor came forward the most, so I researched them mor
 I installed Prettier as my code formatter. Based on the fact Prettier has the most installs, it shows me that more people find this a nice formatter. Also, Prettier supports the most languages. This way the chances are smaller that I have to install an extra formatter in the future.
 
 ## :symbols: CLI
+
+![Picture of new terminal](https://github.com/Sophievanderburg/blok-tech/wiki/images/terminal.png)
+
+
 **Text**   
-I set the font-size bigger, because I found it too small. I also set the line-height a bit higher. This makes it clearer for me.
+I set the font-size bigger, because I thought it was too small when you opened it. I also set the line-height a bit higher. This makes it clearer for me.
 
 **Prompt**   
-I adjusted my prompt, because I thought It was too long. First it said ``sophievanderburg@MacBook-Pro-van-Sophie ~ %`` and now it says ``sophievanderburg ~ %``. 
+I adjusted my prompt, because I thought It was too long. First it said ``sophievanderburg@MacBook-Pro-van-Sophie ~ %`` and now it says ``sophievanderburg ~ %``. I also added a bit of color to the prompt, so I can find it more easily.
 
 **Cursor**   
 I made my cursor a vertical bar, because the block was very confusing for me. When I made a typo that I needed to fix, I did not know what would happen: Is this letter deleting or the letter in front of it? So this saves me a lot of confusion.
@@ -64,5 +68,5 @@ I adjusted some of the colours, because it looks more nice. I made the colours m
 * Wanyoike, M. (2020, April 22). 10 Must-have VS Code Extensions for JavaScript Developers. Sitepoint. https://www.sitepoint.com/vs-code-extensions-javascript-developers/
 * Fayock, C. (2019, October 9). What is linting and how can it save you time? FreeCodeCamp. https://www.freecodecamp.org/news/what-is-linting-and-how-can-it-save-you-time/
 * Schäferhoff, N. (2019, July 17). Code Formatting and Code Comments – A Beginner’s Guide to Do It Right. Torquemag. https://torquemag.io/2019/07/code-formatting-guide/
-* https://medium.com/dev-genius/customize-the-macos-terminal-zsh-4cb387e4f447
-* https://osxdaily.com/2013/02/05/improve-terminal-appearance-mac-os-x/
+* Elise, J. (2020, 8 juli). Customize the MacOS Terminal. Medium. https://medium.com/dev-genius/customize-the-macos-terminal-zsh-4cb387e4f447
+* Simple Tricks to Improve the Terminal Appearance in Mac OS X. (2013, 5 februari). Osxdaily. https://osxdaily.com/2013/02/05/improve-terminal-appearance-mac-os-x/
