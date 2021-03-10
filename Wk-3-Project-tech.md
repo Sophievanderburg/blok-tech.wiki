@@ -20,6 +20,7 @@ I only adjusted the font size, of the rest I thought the default was good.
 ESLint, JSHint & JSLint came forward the most, so I researched them more than the rest
 | ESLint                            | JSHint                          | JSLint                             |
 | --------------------------------- |---------------------------------| -----------------------------------|
+| https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint| https://marketplace.visualstudio.com/items?itemName=dbaeumer.jshint| https://marketplace.visualstudio.com/items?itemName=ajhyndman.jslint |
 | 8 million intsalls                | 1.8 million installs            | 136,000 installs                   |
 | configurable                      | configurable                    | not configurable                   |
 | Completely supports ES6 and React | Supports basic ES6              | No support for ES6 or React        |
@@ -29,17 +30,25 @@ ESLint, JSHint & JSLint came forward the most, so I researched them more than th
 I installed ESLint. For me it was either ESLint or JSHint, because JSLint is not configurable. After that I dit not really know how to choose, because they are both well reviewed. What made me make this decision was that JSHints only support basic ES6. Also, multiple resources said that ESLint is the best linter. And lastly, ESLint is also to most used linter. That is why I chose ESLint.
 
 #### Formatter
-Formatting does not have anything to do with working code. Formatting is for people who code, so they can read code form others (and their own) better.
+Formatting does not have anything to do with working code. You format your code to make it look nicer and also more readable. If you format you code, other developers will read your code more easily. This way your code is better to understand and better to work with.
 
-I installed Prettier as code formatter.
+Beautify, Prettier & JS refactor came forward the most, so I researched them more than the rest
+| Beautify                          | Prettier                        | JS Refactor                        |
+| --------------------------------- |---------------------------------| -----------------------------------|
+| https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify | https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode| https://marketplace.visualstudio.com/items?itemName=cmstead.jsrefactor |
+| 6.3 million intsalls              | 11.2 million installs           | 210,000 installs                   |
+| Available as package in VS Code   | Available as package in VS Code | Available as package in VS Code    |
+| Customisable                      | Customisable                    | Customisable                       |
+| JavaScript, JSON, CSS, Sass and HTML   | JavaScript, TypeScript, Flow, JSX, JSON, CSS, SCSS, <br /> Less, HTML, Vue, Angular, GraphQL, Markdown and YAML | JavaScript, Vue, HTML and Typescript               |
+
+I installed Prettier as my code formatter. Based on the fact Prettier has the most installs, it shows me that more people find this a nice formatter. Also, Prettier supports the most languages. This way the chances are smaller that I have to install an extra formatter in the future.
 
 ## :symbols: CLI's and configurations
 CLI's and configurations
 
 ## :books: Used sources
-* https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49
-* https://livecodestream.dev/post/the-best-vs-code-extensions-for-javascript-developers-for-2021/
-* https://www.sitepoint.com/vs-code-extensions-javascript-developers/
-* https://en.wikipedia.org/wiki/Lint(software)
-* https://www.freecodecamp.org/news/what-is-linting-and-how-can-it-save-you-time/
-* https://torquemag.io/2019/07/code-formatting-guide/
+* Meghani, S. (2017, July 24). JavaScript Linting Tools Comparison. Codeburst. https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49
+* Cruz Martinez, J. (2020, December 29). The best VS Code extensions for JavaScript developers for 2021. LiveCodeStream. https://livecodestream.dev/post/the-best-vs-code-extensions-for-javascript-developers-for-2021/
+* Wanyoike, M. (2020, April 22). 10 Must-have VS Code Extensions for JavaScript Developers. Sitepoint. https://www.sitepoint.com/vs-code-extensions-javascript-developers/
+* Fayock, C. (2019, October 9). What is linting and how can it save you time? FreeCodeCamp. https://www.freecodecamp.org/news/what-is-linting-and-how-can-it-save-you-time/
+* Schäferhoff, N. (2019, July 17). Code Formatting and Code Comments – A Beginner’s Guide to Do It Right. Torquemag. https://torquemag.io/2019/07/code-formatting-guide/
