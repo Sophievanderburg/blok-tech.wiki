@@ -1,4 +1,4 @@
-# Research the world of development tooling
+# 📚 Desk research: Development tooling
 
 ## 🎨 Text Editors Themes
 I think the color theme is to make you work space look nice. It also helps you to write code by giving certain parts of code a certain color.
